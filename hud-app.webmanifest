@@ -1,0 +1,16 @@
+{
+  "id": "./hud.html",
+  "name": "تحفيظ سورة هود — المشهد الذهني",
+  "short_name": "سورة هود",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./hud.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5ee",
+  "theme_color": "#154b3e",
+  "icons": [
+    { "src": "hud-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "hud-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
